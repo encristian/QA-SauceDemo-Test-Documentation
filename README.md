@@ -16,15 +16,15 @@ The purpose of this project is to document the manual testing process for the Sa
 
 This project covers:
 
-Manual testing
-Test planning
-Test case design
-Positive test scenarios
-Negative test scenarios
-Bug reporting
-Test summary reporting
-QA documentation structure
-Git version control
+* Manual testing
+* Test planning
+* Test case design
+* Positive test scenarios
+* Negative test scenarios
+* Bug reporting
+* Test summary reporting
+* QA documentation structure
+* Git version control
 
 ---
 
@@ -42,16 +42,19 @@ The application tested in this project is SauceDemo.
 
 SauceDemo is a demo e-commerce website used for practicing software testing and test automation.
 
+Main tested areas:
+
+* Login
+* Products page
+* Cart
+* Checkout flow
+* Order completion
+
 ---
 
-## Main tested areas:
+## Project Structure
 
-Login
-Products page
-Cart
-Checkout flow
-Order completion
-Project Structure
+```text
 SauceDemo-QA-Test-Documentation/
 │
 ├── Test-Plan/
@@ -73,50 +76,45 @@ SauceDemo-QA-Test-Documentation/
 │
 ├── .gitignore
 └── README.md
-Documentation Included
+```
 
 ---
 
-## Test Plan
+## Documentation Included
+
+### Test Plan
 
 The test plan describes the testing scope, objectives, test approach, test environment, test types, entry criteria, exit criteria and risks.
 
----
-
-## Test Cases
+### Test Cases
 
 The test cases describe step-by-step manual testing scenarios for the main application flows.
 
----
+Covered areas:
 
-## Covered areas:
+* Login functionality
+* Products page validation
+* Cart functionality
+* Checkout flow validation
 
-Login functionality
-Products page validation
-Cart functionality
-Checkout flow validation
-
----
-
-## Bug Reports
+### Bug Reports
 
 The bug reports describe defects found during testing, including steps to reproduce, actual result, expected result, severity and priority.
 
----
-
-## Test Summary Report
+### Test Summary Report
 
 The test summary report presents the final testing results, number of executed test cases, passed tests, failed tests and final conclusion.
 
 ---
 
 ## Tools Used
-Manual Testing
-Markdown
-Git
-GitHub
-Browser DevTools
-Visual Studio / text editor
+
+* Manual Testing
+* Markdown
+* Git
+* GitHub
+* Browser DevTools
+* Visual Studio / text editor
 
 ---
 
@@ -124,14 +122,14 @@ Visual Studio / text editor
 
 Through this project, I practiced:
 
-Writing a test plan
-Creating manual test cases
-Writing positive and negative test scenarios
-Creating structured bug reports
-Writing a test summary report
-Organizing QA documentation
-Using Git commits
-Building a QA portfolio project
+* Writing a test plan
+* Creating manual test cases
+* Writing positive and negative test scenarios
+* Creating structured bug reports
+* Writing a test summary report
+* Organizing QA documentation
+* Using Git commits
+* Building a QA portfolio project
 
 ---
 
