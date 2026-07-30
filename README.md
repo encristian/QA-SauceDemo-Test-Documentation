@@ -30,7 +30,7 @@ This project covers:
 
 ## Background
 
-I have over 3 years of experience in QA and created this project to practice and demonstrate manual QA documentation skills.
+I have over 2 years of experience in QA and created this project to practice and demonstrate manual QA documentation skills.
 
 This project is part of my QA portfolio and is intended to showcase my ability to analyze application flows, write clear test cases, document defects and create structured QA documentation.
 
